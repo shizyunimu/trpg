@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鈴城 鴇羽 | Character</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/character-detail.css">
+  <script src="assets/js/character-profile-toggle.js" defer></script>
+  <script src="assets/js/character-image-modal.js" defer></script>
+</head>
+
+<body style="--image-color:#F49E95">
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="character.html">Character</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="character-detail">
+  <div class="character-detail__inner">
+
+    <!-- hero -->
+    <section class="character-hero">
+      <div class="character-hero__bg-circle"></div>
+      <div class="character-hero__mask">
+        <img src="assets/images/character/tokiha_smile.png" alt="">
+      </div>
+
+      <img
+        src="assets/images/character/tokiha.png"
+        alt="鈴城 鴇羽"
+        class="character-hero__main js-image-modal"
+      >
+    </section>
+
+    <!-- content -->
+    <section class="character-detail__content">
+      <p class="character-hero__role">VOIDHO1</p>
+
+      <div class="character-name">
+        <h1 class="character-name__main">鈴城 鴇羽</h1>
+        <span class="character-name__ruby">すずしろ ときは</span>
+      </div>
+
+      <p class="character-quote">
+        僕は鈴城鴇羽です。以後お見知りおきを
+      </p>
+
+      <section class="character-info">
+        <div class="character-info__item">
+          <span class="character-info__label">年齢</span>
+          <span class="character-info__value">22</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">イメージカラー</span>
+          <span class="character-info__value character-info__color">
+            <span class="character-info__color-circle"></span>
+            #F49E95
+          </span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">身長</span>
+          <span class="character-info__value">175cm</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">一人称</span>
+          <span class="character-info__value">僕</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">誕生日</span>
+          <span class="character-info__value">3/3</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">二人称</span>
+          <span class="character-info__value">君、おまえ</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">職業</span>
+          <span class="character-info__value">刑事</span>
+        </div>
+
+      </section>
+
+      <div class="character-profile-toggle">
+        <button class="character-profile-toggle__btn" type="button">
+          詳細プロフィール
+          <span class="character-profile-toggle__icon">▼</span>
+        </button>
+      </div>
+
+      <div class="character-profile-detail" hidden>
+        <p>
+          真面目でしっかりもの。まさに模範的な人間……のようだが、まだまだ青いところの抜けない少々生意気な青年。
+          ころころとよく表情を変えているが、本人は冷静沈着のつもり。<br>
+          困ったことがあると自分で何とかしようとする癖がある。
+        </p>
+
+        <p>
+          普段は敬語だが、見知った相手には少し崩した言葉使いをすることも。
+        </p>
+
+        <p>「僕は鈴城鴇羽です。以後お見知りおきを」</p>
+        <p>「だから……、もういいです、分かりました」</p>
+        <p>「ついてくるなよ、僕は親鳥じゃないんだぞ」</p>
+      </div>
+
+      <nav class="character-nav">
+        <a href="yakumo.html" class="character-nav__btn prev">‹ Prev</a>
+        <a href="nui.html" class="character-nav__btn next">Next ›</a>
+      </nav>
+    </section>
+
+  </div>
+</main>
+
+<!-- image modal -->
+<div class="image-modal" hidden>
+  <div class="image-modal__bg"></div>
+  <div class="image-modal__content">
+    <button class="image-modal__close" aria-label="閉じる"></button>
+    <img class="image-modal__img" src="" alt="">
+  </div>
+</div>
+
+</body>
+</html>

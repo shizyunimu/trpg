@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>乾井 縫 | Character</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/character-detail.css">
+  <script src="assets/js/character-profile-toggle.js" defer></script>
+  <script src="assets/js/character-image-modal.js" defer></script>
+</head>
+
+<body style="--image-color:#B93C3E">
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="character.html">Character</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="character-detail">
+  <div class="character-detail__inner">
+
+    <!-- hero -->
+    <section class="character-hero">
+      <div class="character-hero__bg-circle"></div>
+      <div class="character-hero__mask">
+        <img src="assets/images/character/nui_smile.png" alt="">
+      </div>
+
+      <img
+        src="assets/images/character/nui.png"
+        alt="乾井 縫"
+        class="character-hero__main js-image-modal"
+      >
+    </section>
+
+    <!-- content -->
+    <section class="character-detail__content">
+      <p class="character-hero__role">キルキルPC</p>
+
+      <div class="character-name">
+        <h1 class="character-name__main">乾井 縫</h1>
+        <span class="character-name__ruby">いぬい ぬい</span>
+      </div>
+
+      <p class="character-quote">
+        下から読んでも上から読んでも「いぬいぬい」なんだ。<br>
+        へへ、覚えやすいだろ！
+      </p>
+
+      <section class="character-info">
+        <div class="character-info__item">
+          <span class="character-info__label">年齢</span>
+          <span class="character-info__value">20</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">イメージカラー</span>
+          <span class="character-info__value character-info__color">
+            <span class="character-info__color-circle"></span>
+            #B93C3E
+          </span>
+        </div>
+        
+        <div class="character-info__item">
+          <span class="character-info__label">身長</span>
+          <span class="character-info__value">181.7cm</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">一人称</span>
+          <span class="character-info__value">オレ</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">誕生日</span>
+          <span class="character-info__value">11/1</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">二人称</span>
+          <span class="character-info__value">呼び捨て</span>
+        </div>
+        
+        <div class="character-info__item">
+          <span class="character-info__label">職業</span>
+          <span class="character-info__value">大学生</span>
+        </div>
+
+      </section>
+
+      <div class="character-profile-toggle">
+        <button class="character-profile-toggle__btn" type="button">
+          詳細プロフィール
+          <span class="character-profile-toggle__icon">▼</span>
+        </button>
+      </div>
+
+      <div class="character-profile-detail" hidden>
+        <p>「オレ、乾井縫。よろしくな！」</p>
+        <p>元陸上部。大学受験の際に勉学を優先するため部活を早めに辞めた。</p>
+        <p>短距離だと速い。体力はそれほどないため長時間やるスポーツは苦手。</p>
+        <p>幼いころに少しだけ柔道を習っていた影響で身のこなしは軽い方。</p>
+      </div>
+
+      <nav class="character-nav">
+        <a href="tokiha.html" class="character-nav__btn prev">‹ Prev</a>
+        <a href="tomose.html" class="character-nav__btn next">Next ›</a>
+      </nav>
+    </section>
+
+  </div>
+</main>
+
+<!-- image modal -->
+<div class="image-modal" hidden>
+  <div class="image-modal__bg"></div>
+  <div class="image-modal__content">
+    <button class="image-modal__close" aria-label="閉じる"></button>
+    <img class="image-modal__img" src="" alt="">
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+/* =========================
+   base
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* =========================
+   character page background
+========================= */
+.character {
+  min-height: 100vh;
+  padding: 120px 40px;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(#F2F2F2 2px, transparent 2px),
+    linear-gradient(90deg, #F2F2F2 2px, transparent 2px);
+  background-size: 30px 30px;
+}
+
+/* =========================
+   character list
+========================= */
+.character__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 64px 8px;
+}
+
+/* =========================
+   character item
+========================= */
+.character__item {
+  display: flex;
+  justify-content: center;
+}
+
+/* =========================
+   character link
+========================= */
+.character__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-decoration: none;
+  color: #000;
+}
+
+.character__link:hover {
+  background-color: transparent;
+}
+
+/* =========================
+   icon
+========================= */
+.character__icon-wrap {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #D9D9D9; /* 通常時グレー */
+
+  transition: background-color 0.3s ease;
+}
+
+.character__icon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.character__icon-wrap {
+  transition: background-color 0.3s ease,
+              transform 0.2s ease;
+}
+
+.character__link:hover .character__icon-wrap {
+  transform: scale(1.05);
+}
+
+/* =========================
+   hover icon color
+========================= */
+.character__link:hover .is-nui {
+  background-color: #E6B6B7;
+}
+
+.character__link:hover .is-tomose {
+  background-color: #B7C8C5;
+}
+
+.character__link:hover .is-petra {
+  background-color: #F2B4AC;
+}
+
+.character__link:hover .is-yakumo {
+  background-color: #B7C8C5;
+}
+
+.character__link:hover .is-tokiha {
+  background-color: #F7C9C1;
+}
+
+/* =========================
+   text
+========================= */
+.character__name-small {
+  margin-top: 28px;
+  margin-bottom: 14px;
+
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.character__name-large {
+  margin: 0;
+
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+/* ============================
+   character-info 最終構成
+============================ */
+
+.character-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-bottom: 40px;
+}
+
+.character-info__col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 通常行はボーダーなし */
+.character-info__item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 0 0 12px;
+  margin-bottom: 28px;
+  border-bottom: none;
+}
+
+/* 二人称の位置だけボーダー */
+.character-info__item--last {
+  border-bottom: 1px solid var(--line-color);
+  padding-bottom: 12px;
+  margin-bottom: 0;
+}
+
+/* ラベル色（指示どおり） */
+.character-info__label {
+  color: #AAAAAA;
+  font-weight: 700;
+}
+
+/* 空行（イメージカラーと一人称の間） */
+.character-info__spacer {
+  height: 40px;
+}
+
+/* カラー表示 */
+.character-info__color {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}

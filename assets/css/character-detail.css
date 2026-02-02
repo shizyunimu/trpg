@@ -1,0 +1,392 @@
+:root {
+  --image-color: #B93C3E;
+  --line-color: #000;
+  --text-main: #000;
+}
+
+/* =========================
+   base
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  color: var(--text-main);
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(#fafafa 2px, transparent 2px),
+    linear-gradient(90deg, #fafafa 2px, transparent 2px);
+  background-size: 30px 30px;
+}
+
+
+/* =========================
+   header
+========================= */
+.header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 90px;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 200;
+}
+
+.header__inner {
+  max-width: 1440px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+}
+
+.header__nav {
+  margin-left: auto;
+}
+
+.header__menu {
+  display: flex;
+  gap: 64px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header__menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* =========================
+   main layout
+========================= */
+.character-detail {
+  padding-top: 90px;
+}
+
+.character-detail__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px clamp(40px, 6vw, 120px) 160px;
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 80px;
+}
+
+/* =========================
+   hero
+========================= */
+.character-hero {
+  position: relative;
+  min-height: 900px;
+  z-index: 1;
+}
+
+.character-hero__bg-circle {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 280px;
+  height: 626px;
+  background: var(--image-color);
+  border-radius: 140px 140px 0 0;
+  z-index: 0;
+}
+
+.character-hero__mask {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 280px;
+  height: 626px;
+  border-radius: 140px 140px 0 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.character-hero__mask img {
+  position: absolute;
+  width: 360px;
+  left: -25px;
+  bottom: -10px;
+  opacity: 0.45;
+  pointer-events: none;
+  transform: scale(1.3);
+}
+
+.character-hero__main {
+  position: absolute;
+  top: 0;
+  height: clamp(760px, 92vh, 1080px);
+  z-index: 10;
+  cursor: zoom-in;
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+
+/* =========================
+   content
+========================= */
+.character-hero__role {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.character-name {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.character-name__main,
+.character-name__ruby,
+.character-info__label,
+.character-info__value {
+  font-family: "A P-OTF Shuei KakuGo Kin Std", "Noto Sans JP", sans-serif;
+}
+
+.character-info__label,
+.character-profile-toggle__btn {
+  color: #aaa;
+}
+
+.character-quote {
+  margin-bottom: 56px;
+  padding-left: 16px;
+  border-left: 4px solid var(--line-color);
+  line-height: 1.9;
+}
+
+.character-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 64px;
+}
+
+.character-info__item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-bottom: 1px solid var(--line-color);
+  padding-bottom: 12px;
+}
+
+.character-info__color {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.character-info__color-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--image-color);
+}
+
+/* =========================
+   profile toggle
+========================= */
+.character-profile-toggle {
+  margin-top: 32px;
+}
+
+.character-profile-toggle__btn {
+  width: 100%;
+  padding: 20px 0;
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.character-profile-toggle__icon {
+  transition: transform 0.3s ease;
+}
+
+.character-profile-toggle__btn.is-open
+.character-profile-toggle__icon {
+  transform: rotate(180deg);
+}
+
+.character-profile-detail {
+  line-height: 2;
+  animation: fadeIn 0.3s ease;
+}
+
+/* =========================
+   prev / next
+========================= */
+
+.character-nav {
+  margin-top: 160px;
+}
+
+/* 共通 */
+.character-nav__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 28px;
+  border: 2px solid #000;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #000;
+  background: #fff;
+  position: fixed;
+  bottom: 40px;
+  z-index: 50;
+}
+
+/* 左 */
+.character-nav__btn.prev {
+  left: 40px;
+}
+
+/* 右 */
+.character-nav__btn.next {
+  right: 40px;
+}
+
+/* =========================
+   image modal
+========================= */
+.image-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+}
+
+.image-modal[hidden] {
+  display: none;
+}
+
+.image-modal__bg {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 0;
+}
+
+.image-modal__content {
+  position: relative;
+  z-index: 2;
+}
+
+.image-modal__img {
+  max-width: 90vw;
+  max-height: 90vh;
+  cursor: zoom-out;
+  animation: fadeUp 0.3s ease;
+}
+
+/* close button */
+.image-modal__close {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  width: 48px;
+  height: 48px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.image-modal__close::before,
+.image-modal__close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 28px;
+  height: 2px;
+  background: #000;
+}
+
+.image-modal__close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.image-modal__close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* =========================
+   responsive
+========================= */
+@media (max-width: 900px) {
+  .character-detail__inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .character-hero {
+    min-height: auto;
+    padding-bottom: 40px;
+  }
+
+  .character-hero__bg-circle,
+  .character-hero__mask {
+    width: 240px;
+    height: 520px;
+    border-radius: 120px 120px 0 0;
+  }
+
+  .character-hero__mask img {
+    width: 300px;
+    left: -30px;
+    bottom: -10px;
+  }
+
+  .character-hero__main {
+    position: relative;
+    height: clamp(600px, 80vh, 820px);
+    margin: 0 auto;
+  }
+
+  .character-info {
+    grid-template-columns: 1fr;
+  }
+
+  .character-nav__btn.prev {
+    display: none;
+  }
+}
+
+/* =========================
+   animations
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

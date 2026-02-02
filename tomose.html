@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>桑山 友瀬 | Character</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/character-detail.css">
+
+  <script src="assets/js/character-profile-toggle.js" defer></script>
+  <script src="assets/js/character-image-modal.js" defer></script>
+</head>
+
+<body style="--image-color:#517872"><!-- tomoseのイメージカラー -->
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="character.html">Character</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="character-detail">
+  <div class="character-detail__inner">
+
+    <!-- hero -->
+    <section class="character-hero">
+      <div class="character-hero__bg-circle"></div>
+
+      <div class="character-hero__mask">
+        <img src="assets/images/character/tomose_smile.png" alt="">
+      </div>
+
+      <img
+        src="assets/images/character/tomose.png"
+        alt="桑山友瀬"
+        class="character-hero__main js-image-modal"
+      >
+    </section>
+
+    <!-- content -->
+    <section class="character-detail__content">
+      <p class="character-hero__role">いたみあいっこPC</p>
+
+      <div class="character-name">
+        <h1 class="character-name__main">桑山 友瀬</h1>
+        <span class="character-name__ruby">くわやま ともせ</span>
+      </div>
+
+      <p class="character-quote">
+        はじめまして、……えっと、また会った？<br>
+      </p>
+
+      <section class="character-info">
+        <div class="character-info__item">
+          <span class="character-info__label">年齢</span>
+          <span class="character-info__value">18</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">イメージカラー</span>
+          <span class="character-info__value character-info__color">
+            <span class="character-info__color-circle"></span>
+            #517872
+          </span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">身長</span>
+          <span class="character-info__value">180cm</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">一人称</span>
+          <span class="character-info__value">僕</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">誕生日</span>
+          <span class="character-info__value">？？/？？</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">二人称</span>
+          <span class="character-info__value">○○さん、君</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">職業</span>
+          <span class="character-info__value">高校生</span>
+        </div>
+      </section>
+
+      <div class="character-profile-toggle">
+        <button class="character-profile-toggle__btn" type="button">
+          詳細プロフィール
+          <span class="character-profile-toggle__icon">▼</span>
+        </button>
+      </div>
+
+      <div class="character-profile-detail" hidden>
+        <p>「あ、こ、こんにちは……。桑山、友瀬です。よろしくね」</p>
+        <p>高校三年生。写真部所属。</p>
+        <p>控えめで少々考えすぎる性格をしている。話すことは苦手。嫌いではない。</p>
+        <p>昔から写真を撮るのが好きで、風景や物を撮ることも多い。</p>
+      </div>
+
+      <nav class="character-nav">
+        <a href="nui.html" class="character-nav__btn prev">
+          ‹ Prev
+        </a>
+        <a href="petra.html" class="character-nav__btn next">
+          Next ›
+        </a>
+      </nav>
+    </section>
+
+  </div>
+</main>
+
+<!-- image modal -->
+<div class="image-modal" hidden>
+  <div class="image-modal__bg"></div>
+  <div class="image-modal__content">
+    <button class="image-modal__close" aria-label="閉じる"></button>
+    <img class="image-modal__img" src="" alt="">
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>魛之木 夜曇 | Character</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/character-detail.css">
+  <script src="assets/js/character-profile-toggle.js" defer></script>
+  <script src="assets/js/character-image-modal.js" defer></script>
+</head>
+
+<body style="--image-color:#868791">
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="character.html">Character</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="character-detail">
+  <div class="character-detail__inner">
+
+    <!-- hero -->
+    <section class="character-hero">
+      <div class="character-hero__bg-circle"></div>
+      <div class="character-hero__mask">
+        <img src="assets/images/character/yakumo_smile.png" alt="">
+      </div>
+
+      <img
+        src="assets/images/character/yakumo.png"
+        alt="魛之木 夜曇"
+        class="character-hero__main js-image-modal"
+      >
+    </section>
+
+    <!-- content -->
+    <section class="character-detail__content">
+      <p class="character-hero__role">いわひらHO柊</p>
+
+      <div class="character-name">
+        <h1 class="character-name__main">魛之木 夜曇</h1>
+        <span class="character-name__ruby">とうのぎ やくも</span>
+      </div>
+
+      <p class="character-quote">
+        ……私たちなら、やれる。
+      </p>
+
+      <section class="character-info">
+        <div class="character-info__item">
+          <span class="character-info__label">年齢</span>
+          <span class="character-info__value">23</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">イメージカラー</span>
+          <span class="character-info__value character-info__color">
+            <span class="character-info__color-circle"></span>
+            #868791
+          </span>
+        </div>
+        <div class="character-info__item">
+          <span class="character-info__label">身長</span>
+          <span class="character-info__value">189cm</span>
+        </div>
+        <div class="character-info__item">
+          <span class="character-info__label">一人称</span>
+          <span class="character-info__value">私（本来は俺）</span>
+        </div>
+        <div class="character-info__item">
+          <span class="character-info__label">誕生日</span>
+          <span class="character-info__value">不明</span>
+        </div>
+        <div class="character-info__item">
+          <span class="character-info__label">二人称</span>
+          <span class="character-info__value">あなた、君</span>
+        </div>
+        <div class="character-info__item">
+          <span class="character-info__label">職業</span>
+          <span class="character-info__value">信者</span>
+        </div>
+      </section>
+
+      <div class="character-profile-toggle">
+        <button class="character-profile-toggle__btn" type="button">
+          詳細プロフィール
+          <span class="character-profile-toggle__icon">▼</span>
+        </button>
+      </div>
+
+      <div class="character-profile-detail" hidden>
+        <p>「魛之木夜曇です。……呼ぶときは夜曇と呼んでください」</p>
+        <p>寡黙なようでいて、よく喋る男。普段は敬語。</p>
+        <p>縦に大きく威圧感があるため、子供たちに怖がられないか常日頃気にしている。</p>
+        <p>しかしその体のおかげで、小柄な教祖のことを支えられることを嬉しく思っている。</p>
+        <p>教祖の力を信じており、そこには一点の曇りもない。</p>
+        <p>真っ直ぐに教祖が世界の悪を滅した未来を見ており、手助けをできることを誇りに思っている。……はずだ。</p>
+      </div>
+
+      <nav class="character-nav">
+        <a href="petra.html" class="character-nav__btn prev">‹ Prev</a>
+        <a href="tokiha.html" class="character-nav__btn next">Next ›</a>
+      </nav>
+    </section>
+
+  </div>
+</main>
+
+<!-- image modal -->
+<div class="image-modal" hidden>
+  <div class="image-modal__bg"></div>
+  <div class="image-modal__content">
+    <button class="image-modal__close" aria-label="閉じる"></button>
+    <img class="image-modal__img" src="" alt="">
+  </div>
+</div>
+
+</body>
+</html>

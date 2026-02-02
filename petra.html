@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ペトラ | Character</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/character-detail.css">
+  <script src="assets/js/character-profile-toggle.js" defer></script>
+  <script src="assets/js/character-image-modal.js" defer></script>
+</head>
+
+<body style="--image-color:#E23827">
+
+<header class="header">
+  <div class="header__inner">
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="character.html">Character</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="character-detail">
+  <div class="character-detail__inner">
+
+    <!-- hero -->
+    <section class="character-hero">
+      <div class="character-hero__bg-circle"></div>
+      <div class="character-hero__mask">
+        <img src="assets/images/character/petra_smile.png" alt="">
+      </div>
+
+      <img
+        src="assets/images/character/petra.png"
+        alt="ペトラ"
+        class="character-hero__main js-image-modal"
+      >
+    </section>
+
+    <!-- content -->
+    <section class="character-detail__content">
+      <p class="character-hero__role">グドモHO不老不死</p>
+
+      <div class="character-name">
+        <h1 class="character-name__main">ペトラ</h1>
+      </div>
+
+      <p class="character-quote">
+        はぁい！あたし、……んーと、何だっけ？まいっか！<br>
+        今日もたのしいこと探そ！
+      </p>
+
+      <section class="character-info">
+        <div class="character-info__item">
+          <span class="character-info__label">年齢</span>
+          <span class="character-info__value">不明</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">イメージカラー</span>
+          <span class="character-info__value character-info__color">
+            <span class="character-info__color-circle"></span>
+            #E23827
+          </span>
+        </div>
+        
+        <div class="character-info__item">
+          <span class="character-info__label">身長</span>
+          <span class="character-info__value">194cm</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">一人称</span>
+          <span class="character-info__value">あたし</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">誕生日</span>
+          <span class="character-info__value">不明</span>
+        </div>
+
+        <div class="character-info__item">
+          <span class="character-info__label">二人称</span>
+          <span class="character-info__value">その時々で変化</span>
+        </div>
+        
+        <div class="character-info__item">
+          <span class="character-info__label">職業</span>
+          <span class="character-info__value">不老不死</span>
+        </div>
+
+      </section>
+
+      <div class="character-profile-toggle">
+        <button class="character-profile-toggle__btn" type="button">
+          詳細プロフィール
+          <span class="character-profile-toggle__icon">▼</span>
+        </button>
+      </div>
+
+      <div class="character-profile-detail" hidden>
+        <p>「ねぇ、あたしの靴知らなぁい？……知らないの？あたしも！」</p>
+        <p>かなり背が高く、美しい顔立ちから大人びて見えるが中身は元気いっぱいな少女のように振る舞う。</p>
+        <p>高いところが好きでよくどこかに登っている。</p>
+        <p>以前は名前はなかったのだが、とある人物に名前を貰った。大層気に入っているらしく、嬉しそうに何度も口に出している。</p>
+      </div>
+
+      <nav class="character-nav">
+        <a href="tomose.html" class="character-nav__btn prev">‹ Prev</a>
+        <a href="yakumo.html" class="character-nav__btn next">Next ›</a>
+      </nav>
+    </section>
+
+  </div>
+</main>
+
+<!-- image modal -->
+<div class="image-modal" hidden>
+  <div class="image-modal__bg"></div>
+  <div class="image-modal__content">
+    <button class="image-modal__close" aria-label="閉じる"></button>
+    <img class="image-modal__img" src="" alt="">
+  </div>
+</div>
+
+</body>
+</html>
